@@ -369,10 +369,10 @@ export const executeChildContext = async <T, Logger extends DurableLogger>(
   const serdes = options?.serdes || defaultSerdes;
   const errorMapper = options?.errorMapper;
   const isVirtual = options?.virtualContext === true;
+  const subType = options?.subType || OperationSubType.RUN_IN_CHILD_CONTEXT;
 
   // Checkpoint at start if not already started and not virtual (fire-and-forget for performance)
   if (!isVirtual && context.getStepData(entityId) === undefined) {
-    const subType = options?.subType || OperationSubType.RUN_IN_CHILD_CONTEXT;
     checkpoint.checkpoint(entityId, {
       Id: entityId,
       ParentId: parentId,

@@ -1,0 +1,15 @@
+# npm uses this file instead of .gitignore
+# List what to EXCLUDE from the package (opposite of .gitignore)
+node_modules/
+coverage/
+*.tsbuildinfo
+.rollup.cache/
+src/
+scripts/
+*.test.ts
+*.spec.ts
+jest.config.*
+tsconfig*.json
+eslint.config.*
+api-extractor.json
+.gitignore

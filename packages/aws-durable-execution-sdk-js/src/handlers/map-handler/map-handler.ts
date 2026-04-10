@@ -12,6 +12,7 @@ import {
 } from "../../types";
 import { log } from "../../utils/logger/logger";
 import { createMapSummaryGenerator } from "../../utils/summary-generators/summary-generators";
+import { withMapSpan } from "../../utils/otel/otel-instrumentation";
 
 export const createMapHandler = <Logger extends DurableLogger>(
   context: ExecutionContext,

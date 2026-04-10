@@ -45,6 +45,7 @@ export function createBuildOptions(options, mode, packageJson) {
 
   const commonConfig = {
     ...options,
+    external: (id) => id.startsWith("@opentelemetry/"),
     onwarn: (warning, warn) => {
       // Suppress warnings for known external dependencies
       if (
@@ -52,6 +53,7 @@ export function createBuildOptions(options, mode, packageJson) {
         (warning.exporter?.startsWith("@aws-sdk/") ||
           warning.exporter?.startsWith("@smithy/") ||
           warning.exporter?.startsWith("@aws-crypto/") ||
+          warning.exporter?.startsWith("@opentelemetry/") ||
           ["crypto", "events"].includes(warning.exporter))
       ) {
         return;
