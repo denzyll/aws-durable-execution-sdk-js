@@ -1,0 +1,387 @@
+[
+  {
+    "EventType": "ExecutionStarted",
+    "EventId": 1,
+    "Id": "bdf43b78-affe-4aab-a05a-a4b760ccb6ae",
+    "EventTimestamp": "2026-04-21T18:36:55.361Z",
+    "ExecutionStartedDetails": {
+      "Input": {
+        "Payload": "{\"maxAttempts\":3}"
+      }
+    }
+  },
+  {
+    "EventType": "ContextStarted",
+    "SubType": "RunInChildContext",
+    "EventId": 2,
+    "Id": "c4ca4238a0b92382",
+    "Name": "approval",
+    "EventTimestamp": "2026-04-21T18:36:55.367Z",
+    "ContextStartedDetails": {}
+  },
+  {
+    "EventType": "ContextStarted",
+    "SubType": "WaitForCallback",
+    "EventId": 3,
+    "Id": "ea66c06c1e1c05fa",
+    "Name": "approval-1",
+    "EventTimestamp": "2026-04-21T18:36:55.367Z",
+    "ParentId": "c4ca4238a0b92382",
+    "ContextStartedDetails": {}
+  },
+  {
+    "EventType": "CallbackStarted",
+    "SubType": "Callback",
+    "EventId": 4,
+    "Id": "2f221a18eb863803",
+    "EventTimestamp": "2026-04-21T18:36:55.368Z",
+    "ParentId": "ea66c06c1e1c05fa",
+    "CallbackStartedDetails": {
+      "CallbackId": "eyJleGVjdXRpb25JZCI6ImI1NjYxOGFlLWExMTUtNDZkZi1iNGY1LTNlM2QwYmQzMTRhOCIsIm9wZXJhdGlvbklkIjoiMmYyMjFhMThlYjg2MzgwMyIsInRva2VuIjoiZjBjYWE3NzEtYTM0NC00MGFiLWIzNDItZjdmNmE3YTUyZWI0In0=",
+      "Timeout": 30,
+      "Input": {}
+    }
+  },
+  {
+    "EventType": "StepStarted",
+    "SubType": "Step",
+    "EventId": 5,
+    "Id": "4f57d0ecf9622a0b",
+    "EventTimestamp": "2026-04-21T18:36:55.370Z",
+    "ParentId": "ea66c06c1e1c05fa",
+    "StepStartedDetails": {}
+  },
+  {
+    "EventType": "StepSucceeded",
+    "SubType": "Step",
+    "EventId": 6,
+    "Id": "4f57d0ecf9622a0b",
+    "EventTimestamp": "2026-04-21T18:36:55.370Z",
+    "ParentId": "ea66c06c1e1c05fa",
+    "StepSucceededDetails": {
+      "Result": {},
+      "RetryDetails": {}
+    }
+  },
+  {
+    "EventType": "CallbackFailed",
+    "SubType": "Callback",
+    "EventId": 7,
+    "Id": "2f221a18eb863803",
+    "EventTimestamp": "2026-04-21T18:36:55.371Z",
+    "ParentId": "ea66c06c1e1c05fa",
+    "CallbackFailedDetails": {
+      "Error": {
+        "Payload": {
+          "ErrorMessage": "Attempt 1 rejected",
+          "ErrorType": "RetryableError"
+        }
+      }
+    }
+  },
+  {
+    "EventType": "InvocationCompleted",
+    "EventId": 8,
+    "EventTimestamp": "2026-04-21T18:36:55.392Z",
+    "InvocationCompletedDetails": {
+      "StartTimestamp": "2026-04-21T18:36:55.361Z",
+      "EndTimestamp": "2026-04-21T18:36:55.392Z",
+      "Error": {},
+      "RequestId": "0ae3dc8e-dfab-46b0-a205-feaee3a35732"
+    }
+  },
+  {
+    "EventType": "ContextFailed",
+    "SubType": "WaitForCallback",
+    "EventId": 9,
+    "Id": "ea66c06c1e1c05fa",
+    "Name": "approval-1",
+    "EventTimestamp": "2026-04-21T18:36:55.396Z",
+    "ParentId": "c4ca4238a0b92382",
+    "ContextFailedDetails": {
+      "Error": {
+        "Payload": {
+          "ErrorType": "CallbackError",
+          "ErrorMessage": "Attempt 1 rejected"
+        }
+      }
+    }
+  },
+  {
+    "EventType": "WaitStarted",
+    "SubType": "Wait",
+    "EventId": 10,
+    "Id": "98c6f2c2287f4c73",
+    "Name": "approval-backoff-1",
+    "EventTimestamp": "2026-04-21T18:36:55.398Z",
+    "ParentId": "c4ca4238a0b92382",
+    "WaitStartedDetails": {
+      "Duration": 1,
+      "ScheduledEndTimestamp": "2026-04-21T18:36:56.398Z"
+    }
+  },
+  {
+    "EventType": "InvocationCompleted",
+    "EventId": 11,
+    "EventTimestamp": "2026-04-21T18:36:55.420Z",
+    "InvocationCompletedDetails": {
+      "StartTimestamp": "2026-04-21T18:36:55.394Z",
+      "EndTimestamp": "2026-04-21T18:36:55.420Z",
+      "Error": {},
+      "RequestId": "908b7ed8-2b7b-4b96-8e9a-013b95d6b428"
+    }
+  },
+  {
+    "EventType": "WaitSucceeded",
+    "SubType": "Wait",
+    "EventId": 12,
+    "Id": "98c6f2c2287f4c73",
+    "Name": "approval-backoff-1",
+    "EventTimestamp": "2026-04-21T18:36:56.397Z",
+    "ParentId": "c4ca4238a0b92382",
+    "WaitSucceededDetails": {
+      "Duration": 1
+    }
+  },
+  {
+    "EventType": "ContextStarted",
+    "SubType": "WaitForCallback",
+    "EventId": 13,
+    "Id": "13cee27a2bd93915",
+    "Name": "approval-2",
+    "EventTimestamp": "2026-04-21T18:36:56.400Z",
+    "ParentId": "c4ca4238a0b92382",
+    "ContextStartedDetails": {}
+  },
+  {
+    "EventType": "CallbackStarted",
+    "SubType": "Callback",
+    "EventId": 14,
+    "Id": "b425e0c75591aa8f",
+    "EventTimestamp": "2026-04-21T18:36:56.400Z",
+    "ParentId": "13cee27a2bd93915",
+    "CallbackStartedDetails": {
+      "CallbackId": "eyJleGVjdXRpb25JZCI6ImI1NjYxOGFlLWExMTUtNDZkZi1iNGY1LTNlM2QwYmQzMTRhOCIsIm9wZXJhdGlvbklkIjoiYjQyNWUwYzc1NTkxYWE4ZiIsInRva2VuIjoiMDEyNjdkMGQtZGVhZi00ZGM5LWIwOGEtMzFlYjAxMGZiMGNmIn0=",
+      "Timeout": 30,
+      "Input": {}
+    }
+  },
+  {
+    "EventType": "StepStarted",
+    "SubType": "Step",
+    "EventId": 15,
+    "Id": "bc5861c5c13a0b06",
+    "EventTimestamp": "2026-04-21T18:36:56.401Z",
+    "ParentId": "13cee27a2bd93915",
+    "StepStartedDetails": {}
+  },
+  {
+    "EventType": "StepSucceeded",
+    "SubType": "Step",
+    "EventId": 16,
+    "Id": "bc5861c5c13a0b06",
+    "EventTimestamp": "2026-04-21T18:36:56.401Z",
+    "ParentId": "13cee27a2bd93915",
+    "StepSucceededDetails": {
+      "Result": {},
+      "RetryDetails": {}
+    }
+  },
+  {
+    "EventType": "CallbackFailed",
+    "SubType": "Callback",
+    "EventId": 17,
+    "Id": "b425e0c75591aa8f",
+    "EventTimestamp": "2026-04-21T18:36:56.402Z",
+    "ParentId": "13cee27a2bd93915",
+    "CallbackFailedDetails": {
+      "Error": {
+        "Payload": {
+          "ErrorMessage": "Attempt 2 rejected",
+          "ErrorType": "RetryableError"
+        }
+      }
+    }
+  },
+  {
+    "EventType": "InvocationCompleted",
+    "EventId": 18,
+    "EventTimestamp": "2026-04-21T18:36:56.423Z",
+    "InvocationCompletedDetails": {
+      "StartTimestamp": "2026-04-21T18:36:56.397Z",
+      "EndTimestamp": "2026-04-21T18:36:56.423Z",
+      "Error": {},
+      "RequestId": "cf31f5b6-9e37-4434-876f-79e8d1380350"
+    }
+  },
+  {
+    "EventType": "ContextFailed",
+    "SubType": "WaitForCallback",
+    "EventId": 19,
+    "Id": "13cee27a2bd93915",
+    "Name": "approval-2",
+    "EventTimestamp": "2026-04-21T18:36:56.426Z",
+    "ParentId": "c4ca4238a0b92382",
+    "ContextFailedDetails": {
+      "Error": {
+        "Payload": {
+          "ErrorType": "CallbackError",
+          "ErrorMessage": "Attempt 2 rejected"
+        }
+      }
+    }
+  },
+  {
+    "EventType": "WaitStarted",
+    "SubType": "Wait",
+    "EventId": 20,
+    "Id": "3a170a9fe4f47efa",
+    "Name": "approval-backoff-2",
+    "EventTimestamp": "2026-04-21T18:36:56.426Z",
+    "ParentId": "c4ca4238a0b92382",
+    "WaitStartedDetails": {
+      "Duration": 1,
+      "ScheduledEndTimestamp": "2026-04-21T18:36:57.426Z"
+    }
+  },
+  {
+    "EventType": "InvocationCompleted",
+    "EventId": 21,
+    "EventTimestamp": "2026-04-21T18:36:56.448Z",
+    "InvocationCompletedDetails": {
+      "StartTimestamp": "2026-04-21T18:36:56.424Z",
+      "EndTimestamp": "2026-04-21T18:36:56.448Z",
+      "Error": {},
+      "RequestId": "b7992761-764e-4b3a-8f9d-5d392c591ccf"
+    }
+  },
+  {
+    "EventType": "WaitSucceeded",
+    "SubType": "Wait",
+    "EventId": 22,
+    "Id": "3a170a9fe4f47efa",
+    "Name": "approval-backoff-2",
+    "EventTimestamp": "2026-04-21T18:36:57.427Z",
+    "ParentId": "c4ca4238a0b92382",
+    "WaitSucceededDetails": {
+      "Duration": 1
+    }
+  },
+  {
+    "EventType": "ContextStarted",
+    "SubType": "WaitForCallback",
+    "EventId": 23,
+    "Id": "12426c956d1bc501",
+    "Name": "approval-3",
+    "EventTimestamp": "2026-04-21T18:36:57.430Z",
+    "ParentId": "c4ca4238a0b92382",
+    "ContextStartedDetails": {}
+  },
+  {
+    "EventType": "CallbackStarted",
+    "SubType": "Callback",
+    "EventId": 24,
+    "Id": "0f42756e5788f9b0",
+    "EventTimestamp": "2026-04-21T18:36:57.430Z",
+    "ParentId": "12426c956d1bc501",
+    "CallbackStartedDetails": {
+      "CallbackId": "eyJleGVjdXRpb25JZCI6ImI1NjYxOGFlLWExMTUtNDZkZi1iNGY1LTNlM2QwYmQzMTRhOCIsIm9wZXJhdGlvbklkIjoiMGY0Mjc1NmU1Nzg4ZjliMCIsInRva2VuIjoiNDM0Y2YxMGYtY2Q0OC00MWIxLTk0YzktMGUxNTBlMTRiMDM3In0=",
+      "Timeout": 30,
+      "Input": {}
+    }
+  },
+  {
+    "EventType": "StepStarted",
+    "SubType": "Step",
+    "EventId": 25,
+    "Id": "79cef6701281790d",
+    "EventTimestamp": "2026-04-21T18:36:57.432Z",
+    "ParentId": "12426c956d1bc501",
+    "StepStartedDetails": {}
+  },
+  {
+    "EventType": "StepSucceeded",
+    "SubType": "Step",
+    "EventId": 26,
+    "Id": "79cef6701281790d",
+    "EventTimestamp": "2026-04-21T18:36:57.432Z",
+    "ParentId": "12426c956d1bc501",
+    "StepSucceededDetails": {
+      "Result": {},
+      "RetryDetails": {}
+    }
+  },
+  {
+    "EventType": "CallbackSucceeded",
+    "SubType": "Callback",
+    "EventId": 27,
+    "Id": "0f42756e5788f9b0",
+    "EventTimestamp": "2026-04-21T18:36:57.432Z",
+    "ParentId": "12426c956d1bc501",
+    "CallbackSucceededDetails": {
+      "Result": {
+        "Payload": "{\"approved\":true}"
+      }
+    }
+  },
+  {
+    "EventType": "InvocationCompleted",
+    "EventId": 28,
+    "EventTimestamp": "2026-04-21T18:36:57.453Z",
+    "InvocationCompletedDetails": {
+      "StartTimestamp": "2026-04-21T18:36:57.428Z",
+      "EndTimestamp": "2026-04-21T18:36:57.453Z",
+      "Error": {},
+      "RequestId": "27104a1b-a5d1-4f66-9f43-d96de0567a7a"
+    }
+  },
+  {
+    "EventType": "ContextSucceeded",
+    "SubType": "WaitForCallback",
+    "EventId": 29,
+    "Id": "12426c956d1bc501",
+    "Name": "approval-3",
+    "EventTimestamp": "2026-04-21T18:36:57.457Z",
+    "ParentId": "c4ca4238a0b92382",
+    "ContextSucceededDetails": {
+      "Result": {
+        "Payload": "\"{\\\"approved\\\":true}\""
+      }
+    }
+  },
+  {
+    "EventType": "ContextSucceeded",
+    "SubType": "RunInChildContext",
+    "EventId": 30,
+    "Id": "c4ca4238a0b92382",
+    "Name": "approval",
+    "EventTimestamp": "2026-04-21T18:36:57.457Z",
+    "ContextSucceededDetails": {
+      "Result": {
+        "Payload": "\"{\\\"approved\\\":true}\""
+      }
+    }
+  },
+  {
+    "EventType": "InvocationCompleted",
+    "EventId": 31,
+    "EventTimestamp": "2026-04-21T18:36:57.458Z",
+    "InvocationCompletedDetails": {
+      "StartTimestamp": "2026-04-21T18:36:57.455Z",
+      "EndTimestamp": "2026-04-21T18:36:57.458Z",
+      "Error": {},
+      "RequestId": "88a0e069-4c79-431e-9672-f99f4a2778ef"
+    }
+  },
+  {
+    "EventType": "ExecutionSucceeded",
+    "EventId": 32,
+    "Id": "bdf43b78-affe-4aab-a05a-a4b760ccb6ae",
+    "EventTimestamp": "2026-04-21T18:36:57.458Z",
+    "ExecutionSucceededDetails": {
+      "Result": {
+        "Payload": "{\"result\":\"{\\\"approved\\\":true}\",\"attempts\":3}"
+      }
+    }
+  }
+]

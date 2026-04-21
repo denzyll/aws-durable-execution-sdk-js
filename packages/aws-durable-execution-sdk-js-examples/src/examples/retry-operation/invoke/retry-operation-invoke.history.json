@@ -1,0 +1,258 @@
+[
+  {
+    "EventType": "ExecutionStarted",
+    "EventId": 1,
+    "Id": "a399fd20-4469-4f82-9ab9-170272cb41e8",
+    "EventTimestamp": "2026-04-21T18:36:55.370Z",
+    "ExecutionStartedDetails": {
+      "Input": {
+        "Payload": "{\"functionName\":\"retry-operation-invoke-target\",\"failUntilAttempt\":3,\"maxAttempts\":3}"
+      }
+    }
+  },
+  {
+    "EventType": "ContextStarted",
+    "SubType": "RunInChildContext",
+    "EventId": 2,
+    "Id": "c4ca4238a0b92382",
+    "Name": "invoke-target",
+    "EventTimestamp": "2026-04-21T18:36:55.375Z",
+    "ContextStartedDetails": {}
+  },
+  {
+    "EventType": "ChainedInvokeStarted",
+    "SubType": "ChainedInvoke",
+    "EventId": 3,
+    "Id": "ea66c06c1e1c05fa",
+    "Name": "invoke-1",
+    "EventTimestamp": "2026-04-21T18:36:55.375Z",
+    "ParentId": "c4ca4238a0b92382",
+    "ChainedInvokeStartedDetails": {
+      "FunctionName": "",
+      "Input": {
+        "Payload": ""
+      },
+      "DurableExecutionArn": ""
+    }
+  },
+  {
+    "EventType": "InvocationCompleted",
+    "EventId": 4,
+    "EventTimestamp": "2026-04-21T18:36:55.398Z",
+    "InvocationCompletedDetails": {
+      "StartTimestamp": "2026-04-21T18:36:55.370Z",
+      "EndTimestamp": "2026-04-21T18:36:55.398Z",
+      "Error": {},
+      "RequestId": "0bff4416-e181-426b-9f8e-06f6a7d47057"
+    }
+  },
+  {
+    "EventType": "ChainedInvokeFailed",
+    "SubType": "ChainedInvoke",
+    "EventId": 5,
+    "Id": "ea66c06c1e1c05fa",
+    "Name": "invoke-1",
+    "EventTimestamp": "2026-04-21T18:36:55.479Z",
+    "ParentId": "c4ca4238a0b92382",
+    "ChainedInvokeFailedDetails": {
+      "Error": {
+        "Payload": {
+          "ErrorMessage": "Intentional failure on attempt 1",
+          "ErrorType": "Error"
+        }
+      }
+    }
+  },
+  {
+    "EventType": "WaitStarted",
+    "SubType": "Wait",
+    "EventId": 6,
+    "Id": "98c6f2c2287f4c73",
+    "Name": "invoke-target-backoff-1",
+    "EventTimestamp": "2026-04-21T18:36:55.497Z",
+    "ParentId": "c4ca4238a0b92382",
+    "WaitStartedDetails": {
+      "Duration": 1,
+      "ScheduledEndTimestamp": "2026-04-21T18:36:56.497Z"
+    }
+  },
+  {
+    "EventType": "InvocationCompleted",
+    "EventId": 7,
+    "EventTimestamp": "2026-04-21T18:36:55.517Z",
+    "InvocationCompletedDetails": {
+      "StartTimestamp": "2026-04-21T18:36:55.481Z",
+      "EndTimestamp": "2026-04-21T18:36:55.517Z",
+      "Error": {},
+      "RequestId": "502fb21c-ca4f-4a94-be58-04678f07ed63"
+    }
+  },
+  {
+    "EventType": "WaitSucceeded",
+    "SubType": "Wait",
+    "EventId": 8,
+    "Id": "98c6f2c2287f4c73",
+    "Name": "invoke-target-backoff-1",
+    "EventTimestamp": "2026-04-21T18:36:56.485Z",
+    "ParentId": "c4ca4238a0b92382",
+    "WaitSucceededDetails": {
+      "Duration": 1
+    }
+  },
+  {
+    "EventType": "ChainedInvokeStarted",
+    "SubType": "ChainedInvoke",
+    "EventId": 9,
+    "Id": "13cee27a2bd93915",
+    "Name": "invoke-2",
+    "EventTimestamp": "2026-04-21T18:36:56.487Z",
+    "ParentId": "c4ca4238a0b92382",
+    "ChainedInvokeStartedDetails": {
+      "FunctionName": "",
+      "Input": {
+        "Payload": ""
+      },
+      "DurableExecutionArn": ""
+    }
+  },
+  {
+    "EventType": "InvocationCompleted",
+    "EventId": 10,
+    "EventTimestamp": "2026-04-21T18:36:56.507Z",
+    "InvocationCompletedDetails": {
+      "StartTimestamp": "2026-04-21T18:36:56.485Z",
+      "EndTimestamp": "2026-04-21T18:36:56.507Z",
+      "Error": {},
+      "RequestId": "368ba524-e973-475c-81d4-3d6783c0e616"
+    }
+  },
+  {
+    "EventType": "ChainedInvokeFailed",
+    "SubType": "ChainedInvoke",
+    "EventId": 11,
+    "Id": "13cee27a2bd93915",
+    "Name": "invoke-2",
+    "EventTimestamp": "2026-04-21T18:36:56.590Z",
+    "ParentId": "c4ca4238a0b92382",
+    "ChainedInvokeFailedDetails": {
+      "Error": {
+        "Payload": {
+          "ErrorMessage": "Intentional failure on attempt 2",
+          "ErrorType": "Error"
+        }
+      }
+    }
+  },
+  {
+    "EventType": "WaitStarted",
+    "SubType": "Wait",
+    "EventId": 12,
+    "Id": "3a170a9fe4f47efa",
+    "Name": "invoke-target-backoff-2",
+    "EventTimestamp": "2026-04-21T18:36:56.594Z",
+    "ParentId": "c4ca4238a0b92382",
+    "WaitStartedDetails": {
+      "Duration": 1,
+      "ScheduledEndTimestamp": "2026-04-21T18:36:57.594Z"
+    }
+  },
+  {
+    "EventType": "InvocationCompleted",
+    "EventId": 13,
+    "EventTimestamp": "2026-04-21T18:36:56.615Z",
+    "InvocationCompletedDetails": {
+      "StartTimestamp": "2026-04-21T18:36:56.592Z",
+      "EndTimestamp": "2026-04-21T18:36:56.615Z",
+      "Error": {},
+      "RequestId": "eee84487-7f2d-40de-b81f-f9e5b961ad00"
+    }
+  },
+  {
+    "EventType": "WaitSucceeded",
+    "SubType": "Wait",
+    "EventId": 14,
+    "Id": "3a170a9fe4f47efa",
+    "Name": "invoke-target-backoff-2",
+    "EventTimestamp": "2026-04-21T18:36:57.595Z",
+    "ParentId": "c4ca4238a0b92382",
+    "WaitSucceededDetails": {
+      "Duration": 1
+    }
+  },
+  {
+    "EventType": "ChainedInvokeStarted",
+    "SubType": "ChainedInvoke",
+    "EventId": 15,
+    "Id": "12426c956d1bc501",
+    "Name": "invoke-3",
+    "EventTimestamp": "2026-04-21T18:36:57.597Z",
+    "ParentId": "c4ca4238a0b92382",
+    "ChainedInvokeStartedDetails": {
+      "FunctionName": "",
+      "Input": {
+        "Payload": ""
+      },
+      "DurableExecutionArn": ""
+    }
+  },
+  {
+    "EventType": "InvocationCompleted",
+    "EventId": 16,
+    "EventTimestamp": "2026-04-21T18:36:57.619Z",
+    "InvocationCompletedDetails": {
+      "StartTimestamp": "2026-04-21T18:36:57.595Z",
+      "EndTimestamp": "2026-04-21T18:36:57.619Z",
+      "Error": {},
+      "RequestId": "073a85c1-09d1-420b-ae66-30c6aa1a0a21"
+    }
+  },
+  {
+    "EventType": "ChainedInvokeSucceeded",
+    "SubType": "ChainedInvoke",
+    "EventId": 17,
+    "Id": "12426c956d1bc501",
+    "Name": "invoke-3",
+    "EventTimestamp": "2026-04-21T18:36:57.701Z",
+    "ParentId": "c4ca4238a0b92382",
+    "ChainedInvokeSucceededDetails": {
+      "Result": {
+        "Payload": "{\"attempt\":3,\"success\":true}"
+      }
+    }
+  },
+  {
+    "EventType": "ContextSucceeded",
+    "SubType": "RunInChildContext",
+    "EventId": 18,
+    "Id": "c4ca4238a0b92382",
+    "Name": "invoke-target",
+    "EventTimestamp": "2026-04-21T18:36:57.705Z",
+    "ContextSucceededDetails": {
+      "Result": {
+        "Payload": "{\"attempt\":3,\"success\":true}"
+      }
+    }
+  },
+  {
+    "EventType": "InvocationCompleted",
+    "EventId": 19,
+    "EventTimestamp": "2026-04-21T18:36:57.706Z",
+    "InvocationCompletedDetails": {
+      "StartTimestamp": "2026-04-21T18:36:57.703Z",
+      "EndTimestamp": "2026-04-21T18:36:57.706Z",
+      "Error": {},
+      "RequestId": "fc6855c7-5957-4f0a-90f6-8a453c9c98ca"
+    }
+  },
+  {
+    "EventType": "ExecutionSucceeded",
+    "EventId": 20,
+    "Id": "a399fd20-4469-4f82-9ab9-170272cb41e8",
+    "EventTimestamp": "2026-04-21T18:36:57.706Z",
+    "ExecutionSucceededDetails": {
+      "Result": {
+        "Payload": "{\"result\":{\"attempt\":3,\"success\":true},\"attempts\":3}"
+      }
+    }
+  }
+]

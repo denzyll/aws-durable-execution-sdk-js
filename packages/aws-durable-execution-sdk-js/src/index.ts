@@ -65,4 +65,9 @@ export {
   RetryStrategyConfig,
 } from "./utils/retry/retry-config";
 export { retryPresets } from "./utils/retry/retry-presets/retry-presets";
+export {
+  retryOperation,
+  RetryOperationConfig,
+  RetryableOperation,
+} from "./utils/retry-operation";
 export { DurableExecutionInvocationInputWithClient } from "./utils/durable-execution-invocation-input/durable-execution-invocation-input";
